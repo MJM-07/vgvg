@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Registration - EduTech Academy</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <span class="logo-text">EduTech Academy</span>
+                </a>
+                
+                <!-- Navbar Toggle for Mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <!-- Navigation Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="courses.html">Courses</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary ms-3">Login</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Contact Section -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h1 class="fw-bold mb-5">Get In Touch</h1>
+                
+                <div class="row g-4">
+                    <!-- Contact Information -->
+                    <div class="col-lg-6">
+                        <div class="contact-info">
+                            <h5 class="fw-bold mb-4">Contact Information</h5>
+                            
+                            <div class="mb-4">
+                                <h6 class="fw-bold mb-2">📍 Address</h6>
+                                <p class="text-muted">Dhaka City College, Dhaka, Bangladesh</p>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="fw-bold mb-2">📞 Phone</h6>
+                                <p class="text-muted">+880 1234-567890</p>
+                                <p class="text-muted">+880 9876-543210</p>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="fw-bold mb-2">📧 Email</h6>
+                                <p class="text-muted">info@edutech.com</p>
+                                <p class="text-muted">support@edutech.com</p>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="fw-bold mb-2">⏰ Business Hours</h6>
+                                <p class="text-muted">Monday - Friday: 9:00 AM - 6:00 PM</p>
+                                <p class="text-muted">Saturday: 10:00 AM - 4:00 PM</p>
+                                <p class="text-muted">Sunday: Closed</p>
+                            </div>
+
+                            <div class="mt-5">
+                                <button class="btn btn-info" onclick="showTime()">Show Current Time</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="col-lg-6">
+                        <div class="map-container">
+                            <iframe 
+                                src="https://maps.google.com/maps?q=Dhaka,Bangladesh&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Form Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6">
+                        <h2 class="fw-bold mb-4 text-center">Register Now</h2>
+                        
+                        <form class="registration-form">
+                            <!-- Full Name -->
+                            <div class="mb-3">
+                                <label for="fullName" class="form-label fw-bold">Full Name *</label>
+                                <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                            </div>
+
+                            <!-- Email Address -->
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-bold">Email Address *</label>
+                                <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                            </div>
+
+                            <!-- Phone Number -->
+                            <div class="mb-3">
+                                <label for="phone" class="form-label fw-bold">Phone Number *</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" required>
+                            </div>
+
+                            <!-- Course Selection -->
+                            <div class="mb-3">
+                                <label for="course" class="form-label fw-bold">Select a Course *</label>
+                                <select class="form-select" id="course" required>
+                                    <option selected disabled>Choose a course...</option>
+                                    <option value="web">Web Development</option>
+                                    <option value="design">Graphic Design</option>
+                                    <option value="marketing">Digital Marketing</option>
+                                    <option value="video">Video Editing</option>
+                                    <option value="python">Python Programming</option>
+                                    <option value="data">Data Science</option>
+                                </select>
+                            </div>
+
+                            <!-- Password -->
+                            <div class="mb-3">
+                                <label for="password" class="form-label fw-bold">Password *</label>
+                                <input type="password" class="form-control" id="password" placeholder="Enter password" required>
+                            </div>
+
+                            <!-- Confirm Password -->
+                            <div class="mb-3">
+                                <label for="confirmPassword" class="form-label fw-bold">Confirm Password *</label>
+                                <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm password" required>
+                            </div>
+
+                            <!-- Gender -->
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Gender</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="gender" id="male" value="male">
+                                    <label class="form-check-label" for="male">Male</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="gender" id="female" value="female">
+                                    <label class="form-check-label" for="female">Female</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="gender" id="other" value="other">
+                                    <label class="form-check-label" for="other">Other</label>
+                                </div>
+                            </div>
+
+                            <!-- Skills -->
+                            <div class="mb-4">
+                                <label class="form-label fw-bold">Skills (Select all that apply)</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="html" value="html">
+                                    <label class="form-check-label" for="html">HTML</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="css" value="css">
+                                    <label class="form-check-label" for="css">CSS</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="javascript" value="javascript">
+                                    <label class="form-check-label" for="javascript">JavaScript</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="python" value="python">
+                                    <label class="form-check-label" for="python">Python</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="design" value="design">
+                                    <label class="form-check-label" for="design">Design</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="marketing" value="marketing">
+                                    <label class="form-check-label" for="marketing">Digital Marketing</label>
+                                </div>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn btn-primary btn-lg w-100">Register Now</button>
+                        </form>
+
+                        <p class="text-center text-muted mt-3 small">
+                            By registering, you agree to our Terms & Conditions and Privacy Policy
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold mb-3">EduTech Academy</h6>
+                    <p class="text-muted">Empowering learners worldwide with quality education and practical skills.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <p class="text-muted mb-2">📍 Dhaka, Bangladesh</p>
+                    <p class="text-muted mb-2">📞 +880 1234-567890</p>
+                    <p class="text-muted">📧 info@edutech.com</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold mb-3">Follow Us</h6>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white-50 text-decoration-none">Facebook</a>
+                        <a href="#" class="text-white-50 text-decoration-none">Twitter</a>
+                        <a href="#" class="text-white-50 text-decoration-none">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-white-50">
+            <div class="text-center text-muted">
+                <p>&copy; 2026 EduTech Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

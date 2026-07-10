@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Courses - EduTech Academy</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <span class="logo-text">EduTech Academy</span>
+                </a>
+                
+                <!-- Navbar Toggle for Mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <!-- Navigation Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="courses.html">Courses</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary ms-3">Login</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h1 class="fw-bold mb-3">All Courses</h1>
+                <p class="text-muted">Explore our comprehensive catalog of professional courses</p>
+            </div>
+        </section>
+
+        <!-- Course Categories -->
+        <section class="py-5">
+            <div class="container">
+                <h5 class="fw-bold mb-4">Browse by Category</h5>
+                <div class="d-flex flex-wrap gap-2 mb-5">
+                    <button class="btn btn-outline-primary btn-sm" onclick="filterCourses('all')">All Categories</button>
+                    <button class="btn btn-outline-primary btn-sm" onclick="filterCourses('web')">Web Development</button>
+                    <button class="btn btn-outline-primary btn-sm" onclick="filterCourses('design')">Graphic Design</button>
+                    <button class="btn btn-outline-primary btn-sm" onclick="filterCourses('marketing')">Digital Marketing</button>
+                    <button class="btn btn-outline-primary btn-sm" onclick="filterCourses('video')">Video Editing</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Grid -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Course 1 -->
+                    <div class="col-lg-3 col-md-6" data-category="web">
+                        <div class="card h-100 course-card shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80" class="card-img-top" alt="Web Development">
+                            <div class="card-body">
+                                <span class="badge bg-info text-dark mb-2">Web Development</span>
+                                <h6 class="card-title fw-bold">HTML & CSS Basics</h6>
+                                <p class="card-text text-muted small">Duration: 4 weeks</p>
+                                <p class="card-text text-muted small">Fee: $49</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <a href="#" class="btn btn-sm btn-primary w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 2 -->
+                    <div class="col-lg-3 col-md-6" data-category="web">
+                        <div class="card h-100 course-card shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1633356122544-f134324ef6db?w=400&q=80" class="card-img-top" alt="JavaScript">
+                            <div class="card-body">
+                                <span class="badge bg-info text-dark mb-2">Web Development</span>
+                                <h6 class="card-title fw-bold">JavaScript Mastery</h6>
+                                <p class="card-text text-muted small">Duration: 6 weeks</p>
+                                <p class="card-text text-muted small">Fee: $79</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <a href="#" class="btn btn-sm btn-primary w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 3 -->
+                    <div class="col-lg-3 col-md-6" data-category="web">
+                        <div class="card h-100 course-card shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80" class="card-img-top" alt="React">
+                            <div class="card-body">
+                                <span class="badge bg-info text-dark mb-2">Web Development</span>
+                                <h6 class="card-title fw-bold">React for Beginners</h6>
+                                <p class="card-text text-muted small">Duration: 8 weeks</p>
+                                <p class="card-text text-muted small">Fee: $99</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <a href="#" class="btn btn-sm btn-primary w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 4 -->
+                    <div class="col-lg-3 col-md-6" data-category="web">
+                        <div class="card h-100 course-card shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&q=80" class="card-img-top" alt="Full Stack">
+                            <div class="card-body">
+                                <span class="badge bg-info text-dark mb-2">Web Development</span>
+                                <h6 class="card-title fw-bold">Full Stack Development</h6>
+                                <p class="card-text text-muted small">Duration: 12 weeks</p>
+                                <p class="card-text text-muted small">Fee: $199</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <a href="#" class="btn btn-sm btn-primary w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 5 -->
+                    <div class="col-lg-3 col-md-6" data-category="design">
+                        <div class="card h-100 course-card shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&q=80" class="card-img-top" alt="Graphic Design">
+                            <div class="card-body">
+                                <span class="badge bg-success text-white mb-2">Graphic Design</span>
+                                <h6 class="card-title fw-bold">Graphic Design Fundamentals</h6>
+                                <p class="card-text text-muted small">Duration: 5 weeks</p>
+                                <p class="card-text text-muted small">Fee: $69</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <a href="#" class="btn btn-sm btn-primary w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 6 -->
+                    <div class="col-lg-3 col-md-6" data-category="design">
+                        <div class="card h-100 course-card shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&q=80" class="card-img-top" alt="Adobe Design">
+                            <div class="card-body">
+                                <span class="badge bg-success text-white mb-2">Graphic Design</span>
+                                <h6 class="card-title fw-bold">Adobe Creative Suite</h6>
+                                <p class="card-text text-muted small">Duration: 7 weeks</p>
+                                <p class="card-text text-muted small">Fee: $89</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <a href="#" class="btn btn-sm btn-primary w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 7 -->
+                    <div class="col-lg-3 col-md-6" data-category="marketing">
+                        <div class="card h-100 course-card shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1460925895917-adf4e7ae9341?w=400&q=80" class="card-img-top" alt="Digital Marketing">
+                            <div class="card-body">
+                                <span class="badge bg-warning text-dark mb-2">Digital Marketing</span>
+                                <h6 class="card-title fw-bold">SEO & SEM Marketing</h6>
+                                <p class="card-text text-muted small">Duration: 5 weeks</p>
+                                <p class="card-text text-muted small">Fee: $59</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <a href="#" class="btn btn-sm btn-primary w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 8 -->
+                    <div class="col-lg-3 col-md-6" data-category="marketing">
+                        <div class="card h-100 course-card shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1460925895917-adf4e7ae9341?w=400&q=80" class="card-img-top" alt="Social Media">
+                            <div class="card-body">
+                                <span class="badge bg-warning text-dark mb-2">Digital Marketing</span>
+                                <h6 class="card-title fw-bold">Social Media Marketing</h6>
+                                <p class="card-text text-muted small">Duration: 4 weeks</p>
+                                <p class="card-text text-muted small">Fee: $49</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <a href="#" class="btn btn-sm btn-primary w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 9 -->
+                    <div class="col-lg-3 col-md-6" data-category="video">
+                        <div class="card h-100 course-card shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1536076136919-e50a1d4645e6?w=400&q=80" class="card-img-top" alt="Video Editing">
+                            <div class="card-body">
+                                <span class="badge bg-danger text-white mb-2">Video Editing</span>
+                                <h6 class="card-title fw-bold">Video Editing Basics</h6>
+                                <p class="card-text text-muted small">Duration: 5 weeks</p>
+                                <p class="card-text text-muted small">Fee: $59</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <a href="#" class="btn btn-sm btn-primary w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 10 -->
+                    <div class="col-lg-3 col-md-6" data-category="video">
+                        <div class="card h-100 course-card shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1536076136919-e50a1d4645e6?w=400&q=80" class="card-img-top" alt="Motion Graphics">
+                            <div class="card-body">
+                                <span class="badge bg-danger text-white mb-2">Video Editing</span>
+                                <h6 class="card-title fw-bold">Motion Graphics & Animation</h6>
+                                <p class="card-text text-muted small">Duration: 7 weeks</p>
+                                <p class="card-text text-muted small">Fee: $89</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <a href="#" class="btn btn-sm btn-primary w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold mb-3">EduTech Academy</h6>
+                    <p class="text-muted">Empowering learners worldwide with quality education and practical skills.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <p class="text-muted mb-2">📍 Dhaka, Bangladesh</p>
+                    <p class="text-muted mb-2">📞 +880 1234-567890</p>
+                    <p class="text-muted">📧 info@edutech.com</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold mb-3">Follow Us</h6>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white-50 text-decoration-none">Facebook</a>
+                        <a href="#" class="text-white-50 text-decoration-none">Twitter</a>
+                        <a href="#" class="text-white-50 text-decoration-none">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-white-50">
+            <div class="text-center text-muted">
+                <p>&copy; 2026 EduTech Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    
+    <script>
+        function filterCourses(category) {
+            const courses = document.querySelectorAll('[data-category]');
+            
+            courses.forEach(course => {
+                if (category === 'all' || course.getAttribute('data-category') === category) {
+                    course.style.display = '';
+                } else {
+                    course.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
